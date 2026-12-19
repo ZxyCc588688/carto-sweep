@@ -1,0 +1,125 @@
+{
+  "known": {
+    "initial_contact": 103,
+    "margin_only": 57,
+    "gain": {
+      "cn_beijing_nanluogu": 0,
+      "cn_chengdu_kuanzhai": 1,
+      "cn_chongqing_jiefangbei": 4,
+      "cn_shaoxing_cangqiao": 0,
+      "intl_amsterdam_canal": 5,
+      "intl_zurich_limmat": 29,
+      "intl_prague_vltava": 5,
+      "intl_london_soho": 3,
+      "intl_tokyo_asakusa": 24,
+      "intl_bangkok_oldtown": 15,
+      "intl_bruges_canal": 5,
+      "intl_nyc_soho": 5,
+      "intl_taipei_dadaocheng": 26,
+      "intl_seoul_bukchon": 33,
+      "cn_suzhou_pingjiang": 11,
+      "cn_nanjing_fuzimiao": 0,
+      "cn_shanghai_laoximen": 14,
+      "cn_shanghai_lujiazui": 3
+    },
+    "wins": 15,
+    "ties": 3,
+    "losses": 0,
+    "p": 6.103515625e-05,
+    "initial": 2882,
+    "baseline_moves": 250,
+    "extra": 160,
+    "median": 1.0,
+    "max": 12.0,
+    "paths": {
+      "clear": 410
+    },
+    "removed": {
+      "road_cross": 182,
+      "water_intrusion": 1
+    },
+    "introduced": 0,
+    "retention": 100.0,
+    "labels": 1241,
+    "buildings": 2068,
+    "seconds": [
+      179.4620959002059,
+      31.571906399913132
+    ],
+    "base": {
+      "new": 0,
+      "resolved": 50,
+      "remaining": 2832,
+      "pair": 52.96946760327995,
+      "union": 45.93094979844804
+    },
+    "after": {
+      "new": 0,
+      "resolved": 233,
+      "remaining": 2649,
+      "pair": 53.09307761565733,
+      "union": 46.08596912342338
+    },
+    "pair_worse": 0,
+    "union_worse": 0
+  },
+  "fresh": {
+    "initial_contact": 50,
+    "margin_only": 60,
+    "gain": {
+      "delft": 5,
+      "ghent": 8,
+      "strasbourg": 15,
+      "porto": 4,
+      "berlin": 8,
+      "stockholm": 25,
+      "osaka": 17,
+      "kyoto": 19,
+      "boston": 26
+    },
+    "wins": 9,
+    "ties": 0,
+    "losses": 0,
+    "p": 0.00390625,
+    "initial": 2033,
+    "baseline_moves": 129,
+    "extra": 110,
+    "median": 1.0,
+    "max": 16.0,
+    "paths": {
+      "clear": 239
+    },
+    "removed": {
+      "road_cross": 126,
+      "water_intrusion": 1
+    },
+    "introduced": 0,
+    "retention": 100.0,
+    "labels": 720,
+    "buildings": 1344,
+    "seconds": [
+      120.33375980006531,
+      33.77065400022548
+    ],
+    "base": {
+      "new": 0,
+      "resolved": 48,
+      "remaining": 1985,
+      "pair": 34.35922986262772,
+      "union": 26.55006275171728
+    },
+    "after": {
+      "new": 0,
+      "resolved": 175,
+      "remaining": 1858,
+      "pair": 34.52725358370868,
+      "union": 26.76274602909711
+    },
+    "pair_worse": 0,
+    "union_worse": 0,
+    "without_ghent": {
+      "base": 47,
+      "after": 166
+    }
+  }
+}
