@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software and credit OpenStreetMap contributors for map data."
+title: "Carto Sweep"
+version: "0.1.0"
+type: software
+authors:
+  - name: "Carto Sweep contributors"
+license: AGPL-3.0-only

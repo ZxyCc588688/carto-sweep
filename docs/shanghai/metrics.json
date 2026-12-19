@@ -1,0 +1,12 @@
+{
+  "tile": "cn_shanghai_laoximen",
+  "profile": "standard",
+  "pair_reduction_pct": 63.743,
+  "initial": 19,
+  "resolved": 8,
+  "new": 0,
+  "remaining": 11,
+  "extra_moves": 7,
+  "labels_before": 27,
+  "labels_after": 27
+}

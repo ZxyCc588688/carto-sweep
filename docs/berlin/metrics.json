@@ -1,0 +1,12 @@
+{
+  "tile": "berlin",
+  "profile": "dense_symbol",
+  "pair_reduction_pct": 54.779,
+  "initial": 85,
+  "resolved": 7,
+  "new": 0,
+  "remaining": 78,
+  "extra_moves": 3,
+  "labels_before": 40,
+  "labels_after": 40
+}

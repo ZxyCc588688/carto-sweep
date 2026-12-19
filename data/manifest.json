@@ -1,0 +1,305 @@
+{
+  "known": [
+    "cn_beijing_nanluogu",
+    "cn_chengdu_kuanzhai",
+    "cn_chongqing_jiefangbei",
+    "cn_shaoxing_cangqiao",
+    "intl_amsterdam_canal",
+    "intl_zurich_limmat",
+    "intl_prague_vltava",
+    "intl_london_soho",
+    "intl_tokyo_asakusa",
+    "intl_bangkok_oldtown",
+    "intl_bruges_canal",
+    "intl_nyc_soho",
+    "intl_taipei_dadaocheng",
+    "intl_seoul_bukchon",
+    "cn_suzhou_pingjiang",
+    "cn_nanjing_fuzimiao",
+    "cn_shanghai_laoximen",
+    "cn_shanghai_lujiazui"
+  ],
+  "fresh": [
+    "berlin",
+    "boston",
+    "delft",
+    "ghent",
+    "kyoto",
+    "osaka",
+    "porto",
+    "stockholm",
+    "strasbourg"
+  ],
+  "sources": {
+    "cn_beijing_nanluogu": {
+      "bbox": [
+        39.9355,
+        116.3985,
+        39.9398,
+        116.405
+      ],
+      "timestamp": "2026-12-14T16:31:45.970487+00:00",
+      "sha256": "3b0a8a185d27cc9282a49d51812d55433cbca788791392116b68d081a9b08bb0"
+    },
+    "cn_chengdu_kuanzhai": {
+      "bbox": [
+        30.6625,
+        104.051,
+        30.6668,
+        104.0572
+      ],
+      "timestamp": "2026-12-14T16:25:47.549894+00:00",
+      "sha256": "45b6fc2be1dd685183e533a54f2a1960f68d063b82f603bba7a5548041a21a2e"
+    },
+    "cn_chongqing_jiefangbei": {
+      "bbox": [
+        29.557,
+        106.574,
+        29.5612,
+        106.5802
+      ],
+      "timestamp": "2026-12-14T16:26:06.478005+00:00",
+      "sha256": "3c090e511d1618c5dee048e7630e56983c29ddd35dbdf24e396c9abd53fd2fff"
+    },
+    "cn_shaoxing_cangqiao": {
+      "bbox": [
+        29.9975,
+        120.5745,
+        30.0018,
+        120.5808
+      ],
+      "timestamp": "2026-12-14T16:26:49.044896+00:00",
+      "sha256": "f50efdb4efaba38be58786230db6a1f552faf76571d1007cb77fce727179866d"
+    },
+    "intl_amsterdam_canal": {
+      "bbox": [
+        52.3685,
+        4.884,
+        52.3728,
+        4.8915
+      ],
+      "timestamp": "2026-12-14T16:27:24.743304+00:00",
+      "sha256": "95b3e525e6ba507a877f82092fb4d36c66d4f9af98a6813b5274319a60ab623f"
+    },
+    "intl_zurich_limmat": {
+      "bbox": [
+        47.3695,
+        8.5405,
+        47.3738,
+        8.5475
+      ],
+      "timestamp": "2026-12-14T16:27:42.753492+00:00",
+      "sha256": "e4c698dfb65070346ea0bdc364ae0839675b61ce0d712073fd7b879433716379"
+    },
+    "intl_prague_vltava": {
+      "bbox": [
+        50.085,
+        14.414,
+        50.0893,
+        14.4212
+      ],
+      "timestamp": "2026-12-14T16:34:18.001850+00:00",
+      "sha256": "0945289112b250dda8dae5558013e32957ffa47dc78bc98d81b3999f0691172c"
+    },
+    "intl_london_soho": {
+      "bbox": [
+        51.5115,
+        -0.1365,
+        51.5158,
+        -0.129
+      ],
+      "timestamp": "2026-12-14T16:29:18.571224+00:00",
+      "sha256": "ed9917e285006a9da960d3d0745b092d0adb5ebd6284ec54b6d64a7623b113ae"
+    },
+    "intl_tokyo_asakusa": {
+      "bbox": [
+        35.7105,
+        139.7935,
+        35.7148,
+        139.8
+      ],
+      "timestamp": "2026-12-14T16:34:47.050747+00:00",
+      "sha256": "7f29e1f81816964e3a7faa6cb352eb752f1c8033a5bf84e16192883e75af116d"
+    },
+    "intl_bangkok_oldtown": {
+      "bbox": [
+        13.7495,
+        100.4935,
+        13.7538,
+        100.4998
+      ],
+      "timestamp": "2026-12-14T16:30:12.249305+00:00",
+      "sha256": "fbf23d8e07f0a0f5ce5778b099230ff997753aef1192d3785246848895e1c402"
+    },
+    "intl_bruges_canal": {
+      "bbox": [
+        51.2065,
+        3.222,
+        51.2108,
+        3.229
+      ],
+      "timestamp": "2026-12-14T16:35:34.277063+00:00",
+      "sha256": "0011a56a57646cd8cae7b265ddf41acf96333641aa26e46cf117e6a7af768288"
+    },
+    "intl_nyc_soho": {
+      "bbox": [
+        40.7215,
+        -74.0035,
+        40.7258,
+        -73.9965
+      ],
+      "timestamp": "2026-12-14T16:36:28.358171+00:00",
+      "sha256": "5b491eb4cdc482bb594d5f590c64c8cc96b2a42bb7a6642ea0dbd2e2dc4340ab"
+    },
+    "intl_taipei_dadaocheng": {
+      "bbox": [
+        25.0535,
+        121.508,
+        25.0578,
+        121.5145
+      ],
+      "timestamp": "2026-12-14T16:38:00.715258+00:00",
+      "sha256": "a757dc2e29b5eb5e2ea29ecad8bee233a9bd9aa00290027788f4134f009bc841"
+    },
+    "intl_seoul_bukchon": {
+      "bbox": [
+        37.58,
+        126.981,
+        37.5842,
+        126.9875
+      ],
+      "timestamp": "2026-12-14T16:38:22.525628+00:00",
+      "sha256": "52eb6f03d4b2f8013833f3f31f8bfa5d84c7eea4e446d9343a6e3ead89304c91"
+    },
+    "cn_suzhou_pingjiang": {
+      "bbox": [
+        31.3125,
+        120.6285,
+        31.3168,
+        120.6345
+      ],
+      "timestamp": "2026-12-14T16:24:31.815746+00:00",
+      "sha256": "faf24b910d0d0f55351851a67f9772fd620cc3182fd348463cd869cd4b01a483"
+    },
+    "cn_nanjing_fuzimiao": {
+      "bbox": [
+        32.0185,
+        118.7855,
+        32.0228,
+        118.7918
+      ],
+      "timestamp": "2026-12-14T16:25:12.372205+00:00",
+      "sha256": "c28e451ab0257a1fcd69e856d3a5cb2f3858c3abde5dc017ccd84f3f5bbcf7cb"
+    },
+    "cn_shanghai_laoximen": {
+      "bbox": [
+        31.2165,
+        121.48,
+        31.2208,
+        121.4862
+      ],
+      "timestamp": "2026-12-14T16:20:06.821042+00:00",
+      "sha256": "11ad58c9fb6560caab8c0c88f8be2b84d8986e3da5a45dd6ee92451451f83829"
+    },
+    "cn_shanghai_lujiazui": {
+      "bbox": [
+        31.2365,
+        121.495,
+        31.2412,
+        121.5015
+      ],
+      "timestamp": "2026-12-14T16:20:22.433383+00:00",
+      "sha256": "d8560e6622d672cd7d90b766bb22def9c3556e013fff211d3b962abf9b2eac65"
+    },
+    "berlin": {
+      "bbox": [
+        52.5275,
+        13.4008,
+        52.5317,
+        13.4072
+      ],
+      "timestamp": "2026-12-19T03:44:43.470094+00:00",
+      "sha256": "17a7dae6856107dcdc55b0f25cfc2b1ba82a11c721a55fd6271f4fd603f20df3"
+    },
+    "boston": {
+      "bbox": [
+        42.3619,
+        -71.0572,
+        42.3661,
+        -71.0508
+      ],
+      "timestamp": "2026-12-19T03:46:04.588382+00:00",
+      "sha256": "7bf68f9d5aade93ad2528deb1a034cea66e7d03310743e87b5dae3d68d88f5d6"
+    },
+    "delft": {
+      "bbox": [
+        52.0095,
+        4.3562,
+        52.0137,
+        4.3626
+      ],
+      "timestamp": "2026-12-19T03:43:16.429836+00:00",
+      "sha256": "a1603f303c0e8c17710777bd7856b928e14ba32222a5a1489e46ac6080580929"
+    },
+    "ghent": {
+      "bbox": [
+        51.0523,
+        3.7185,
+        51.0565,
+        3.7249
+      ],
+      "timestamp": "2026-12-19T03:43:35.960084+00:00",
+      "sha256": "49290aa7d54dd445289175e9a31dfd47e1ce92914f4270a91cf7eb68bb0567de"
+    },
+    "kyoto": {
+      "bbox": [
+        35.0019,
+        135.7718,
+        35.0061,
+        135.7782
+      ],
+      "timestamp": "2026-12-19T03:45:47.032051+00:00",
+      "sha256": "9b99f281585bb478f628598500351275b47bb164709a102cb665715def589f89"
+    },
+    "osaka": {
+      "bbox": [
+        34.6665,
+        135.4988,
+        34.6707,
+        135.5052
+      ],
+      "timestamp": "2026-12-19T03:45:29.828248+00:00",
+      "sha256": "3d12ee3804031d6441351e61f4716f7233b0c86f477fa5d74374da83a3df3d89"
+    },
+    "porto": {
+      "bbox": [
+        41.1402,
+        -8.6162,
+        41.1444,
+        -8.6098
+      ],
+      "timestamp": "2026-12-19T03:44:23.374970+00:00",
+      "sha256": "ff7df0ed2efaccf3ccdfa54951ebbea72237e4f8581e5e014192e2f30ed16489"
+    },
+    "stockholm": {
+      "bbox": [
+        59.3224,
+        18.0678,
+        59.3266,
+        18.0742
+      ],
+      "timestamp": "2026-12-19T03:45:06.822926+00:00",
+      "sha256": "c714d27920ce1552a0ab45c5470032d68bb148a935c57c477c62502f7bb0fc85"
+    },
+    "strasbourg": {
+      "bbox": [
+        48.5791,
+        7.7401,
+        48.5833,
+        7.7465
+      ],
+      "timestamp": "2026-12-19T03:43:50.702841+00:00",
+      "sha256": "228bfba404b536d6ab0ef3233566fa0ab11fdb97c5913e7e6088f6b939a68b36"
+    }
+  }
+}
